@@ -27,7 +27,13 @@ How to install:
 4. Choose your format, and whether you want the new login screen.
  
 Run it again to change your choices or to uninstall. The download contains no game files: the patch is made from your own client, so your other patches are kept.
- 
+
 Requirements: WoW 3.3.5a, build 12340, 64-bit Windows or Linux.
  
 Please note: this changes Wow.exe (a backup is kept) and interface files. Some servers do not allow modified clients, so check the rules first.
+
+## Your own pictures
+
+Make a folder named "wow-ultrawide-custom" inside "wow-widescreen" and put your own
+overlay.png (transparent in the middle) or login.png in it, both 3440x1440. Then run
+the program again.
