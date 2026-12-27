@@ -14,6 +14,12 @@ The new login screen is optional in both.
 |:---:|:---:|
 | <img src="assets/loading-screen-overlay.png"> | <img src="assets/login-screen.png"> |
 
+## New Overlays
+
+**New overlays are now uploaded under overlay-versions. Download additional overlays to further customize the look of your loading screens.**
+
+<img src="overlay-versions/overlay-1.png">
+
 ## Future Plans
 
 Currently all loading screens use the same overlay. Future update will introduce different ones based on the area and expansion (Outland map and a green tint for TBC; Northrend map and blue tint for WOTLK).
